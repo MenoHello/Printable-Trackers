@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Diary for Menopause | MenoHello</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--mh-berry:#c03558;--mh-ink:#302b31;--mh-muted:#665f66;--mh-line:#d8d5d4;--mh-label:#f7f5f4;--mh-header:#f0eeed}
+*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#f7f3f2;color:var(--mh-ink);font-family:Poppins,"Avenir Next",Avenir,Arial,sans-serif}
+.toolbar{max-width:1100px;margin:0 auto 16px;display:flex;justify-content:flex-end}
+.toolbar button{border:0;border-radius:6px;padding:10px 16px;background:#4b4549;color:white;font:600 14px Poppins,sans-serif;cursor:pointer}
+.page{width:10.3in;min-height:7.8in;margin:0 auto;padding:.3in .32in .22in;background:white;box-shadow:0 3px 18px rgba(40,25,25,.10)}
+.masthead{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:7px}
+h1{margin:0;color:var(--mh-berry);font-size:27px;line-height:1.15;font-weight:650;letter-spacing:-.7px}
+.brand{display:block;flex:0 0 auto;width:1.7in;height:auto;margin-top:2px}.brand img{display:block;width:100%;height:auto}
+.intro{margin:6px 0 10px;max-width:9.6in;color:#49434a;font-size:9.5px;line-height:1.4}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8.5px}
+col.label-col{width:20%}col.entry-col{width:13.333%}
+th,td{border:1px solid var(--mh-line);vertical-align:top}
+thead th{height:.57in;padding:6px 4px;background:var(--mh-header);color:var(--mh-ink);text-align:center;vertical-align:middle;font-size:9px;font-weight:650;letter-spacing:.15px}
+thead th:first-child{padding-left:9px;text-align:left;font-size:11px}
+thead .day{display:block;font-size:8px;font-weight:500;color:var(--mh-muted);margin-top:2px}
+tbody th{padding:7px 8px;background:var(--mh-label);text-align:left;font-size:9px;line-height:1.25;font-weight:600;vertical-align:middle}
+tbody td{height:.66in;background:#fff}
+tr.meal-large td{height:.83in}tr.meal-small td{height:.55in}tr.supplements td{height:.6in}tr.other td{height:.52in}
+.date-row th,.date-row td{height:.32in;background:#faf9f8;vertical-align:middle}
+.date-row th{font-size:8px;color:var(--mh-muted);font-weight:500}
+.date-row td{font-size:8px;text-align:center;color:var(--mh-muted)}
+.notes{margin-top:9px;font-size:9px;font-weight:600}
+.notes p{display:inline;margin:0;font-weight:400;color:var(--mh-muted)}
+.notes-line{display:block;margin-top:6px;border-bottom:1px solid #bdb5b5;height:11px}
+footer{display:flex;justify-content:space-between;margin-top:6px;color:var(--mh-muted);font-size:8px}
+@media(max-width:850px){body{padding:10px;overflow-x:auto}.page{margin:0}}
+@page{size:letter landscape;margin:.32in}
+@media print{body{padding:0;margin:0;background:white}.toolbar{display:none!important}.page{width:auto;min-height:0;margin:0;padding:0;box-shadow:none}*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}
+</style>
+</head>
+<body>
+<div class="toolbar"><button type="button" onclick="window.print()">Print / Save as PDF</button></div>
+<main class="page">
+<header class="masthead"><h1>Food Diary for Menopause</h1><div class="brand"><img src="https://img.mailinblue.com/9419935/images/content_library/original/69a9d13b9486c1f5701b092d.png" alt="MenoHello"></div></header>
+<p class="intro">Use this three-day diary to record what you eat and drink alongside any symptoms you notice. Some reactions may occur hours after eating, and patterns may take longer to emerge, so consider repeating the diary over several weeks. Food and symptom entries can help you identify questions to discuss with your healthcare provider; a pattern does not by itself confirm a food intolerance.</p>
+<table aria-label="Three-day food and symptom diary">
+<colgroup><col class="label-col"><col class="entry-col"><col class="entry-col"><col class="entry-col"><col class="entry-col"><col class="entry-col"><col class="entry-col"></colgroup>
+<thead><tr><th scope="col">DAILY TRACKING</th><th scope="col">FOODS<span class="day">DAY 1</span></th><th scope="col">SYMPTOMS<span class="day">DAY 1</span></th><th scope="col">FOODS<span class="day">DAY 2</span></th><th scope="col">SYMPTOMS<span class="day">DAY 2</span></th><th scope="col">FOODS<span class="day">DAY 3</span></th><th scope="col">SYMPTOMS<span class="day">DAY 3</span></th></tr></thead>
+<tbody>
+<tr class="date-row"><th scope="row">Date</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="meal-large"><th scope="row">Breakfast</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="meal-small"><th scope="row">Morning Snack</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="meal-large"><th scope="row">Lunch</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="meal-small"><th scope="row">Afternoon Snack</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="meal-large"><th scope="row">Dinner</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="meal-small"><th scope="row">Evening Snack</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="supplements"><th scope="row">Supplements &amp; Medications<span class="day">Include dose and time, if useful</span></th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="other"><th scope="row">Other<span class="day">e.g. beverages, meal timing, or relevant notes</span></th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table>
+<section class="notes">Additional notes / symptoms that appeared later:<p> Include approximate timing where possible.</p><span class="notes-line"></span><span class="notes-line"></span></section>
+<footer><span>www.menohello.com</span><span>Perimenopause &amp; Menopause Education</span></footer>
+</main>
+</body>
+</html>
